@@ -18,7 +18,7 @@
 
 ## Tools & Technologies
 
-**Node.js • Express • MongoDB • React • Tailwind • Docker • Google Cloud**
+**Node.js • Express • FastAPI • MongoDB • React • Tailwind • Docker • Google Cloud**
 
 ---
 

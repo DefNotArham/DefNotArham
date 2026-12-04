@@ -1,6 +1,6 @@
 # Hi there, I'm Arham 👋
 
-**CS Student | Backend Developer**
+**Student @ Albany High School.**
 
 ---
 

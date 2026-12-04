@@ -1,7 +1,4 @@
 # Hi there, I'm Arham 👋
-
-**Student @ Albany High School.**
-
 ---
 
 ## Experience
